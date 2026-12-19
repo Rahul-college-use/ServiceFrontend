@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block private/dashboard routes from search indexing
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /worker-dashboard
+
+Sitemap: https://your-quickfix-domain.vercel.app/sitemap.xml
