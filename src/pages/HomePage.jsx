@@ -240,7 +240,7 @@ export default function HomePage({ services = [], onGetStarted, onOpenTerms }) {
       {/* Footer */}
       <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-6 text-xs text-slate-500">
         <p>© {new Date().getFullYear()} QuickFix. All rights reserved.</p>
-        <p><a href="https://rgrahulkumardev-one.vercel.app/">Managed by Rahul Kumar.</a></p>
+        
         <div className="flex items-center gap-4">
           <button onClick={onOpenTerms} className="hover:text-slate-900 hover:underline">
             Terms &amp; Conditions
